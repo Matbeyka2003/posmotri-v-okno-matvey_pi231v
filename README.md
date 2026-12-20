@@ -7,3 +7,8 @@ JavaScript: запросы к API (fetch), динамические карточ
 Технологии: HTML5, CSS3 (Grid, Flexbox), JavaScript (ES6+, async/await, fetch), шрифты Oswald и Fira Sans Condensed.
 
 Автор: студент ПИ23-1в. Для работы нужен интернет (API: v-content.practicum-team.ru). Запуск: открыть `index.html`.
+
+## Ссылки
+
+- Репозиторий: https://github.com/Matbeyka2003/posmotri-v-okno-matvey_pi231v
+- Опубликованный проект: https://matbeyka2003.github.io/posmotri-v-okno-matvey_pi231v/
